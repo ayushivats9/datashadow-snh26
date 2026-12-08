@@ -2,7 +2,7 @@
 
 **A zero-trust privacy layer for web apps.** Your data is stored and processed in the browser. Only the minimum answer leaves, and you can verify exactly what the server received.
 
-- Live demo: https://datashadow-eta.vercel.app
+- Live demo: https://datashadow-snh26.vercel.app/
 - Track: Web Development, problem SNH-WD-03 (Zero-Trust Personal Data Architecture)
 - Demo video: add link here
 - Participant: Ayushi (individual entry)
